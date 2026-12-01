@@ -1,6 +1,6 @@
 # Hysteria-script
 
-Hysteria 协议一键部署脚本
+Hysteria 协议一键部署脚本。
 
 ## 一键脚本地址
 
